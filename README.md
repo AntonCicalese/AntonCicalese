@@ -36,9 +36,10 @@ A custom operating system written to run on the processor above.
 ## GitHub stats
  
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=AntonCicalese&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AntonCicalese&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=AntonCicalese&show_icons=true&hide_border=true&v=2" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AntonCicalese&layout=compact&hide_border=true&v=2" alt="Top languages" />
 </p>
+
 ## Contact
  
 - 💼 Business: [anton.cicalese@proton.me](mailto:anton.cicalese@proton.me)
