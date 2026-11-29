@@ -24,8 +24,12 @@ Computer Engineering student at **Politecnico di Milano**, interested in how com
 **[Matrix Multiplication Optimization Analysis](https://github.com/AntonCicalese/MatrixMul-Optimization)** · *Completed(for now)*
 A study of matrix multiplication optimization techniques for high-performance computing, written in C. Includes a Python script for benchmarking and plotting the results.
 `C` `Python` `HPC`
+
+**Image to ASCII Renderer** · *upcoming*
+A renderer that takes an image and prints it using ASCII characters.
+`C` `Image Processing` `ASCII Art`
  
-**RISC-V Microprocessor on FPGA** · *up next*
+**RISC-V Microprocessor on FPGA** · *Soon™*
 Designing and implementing a RISC-V processor in VHDL and running it on an FPGA.
 `VHDL` `RISC-V` `FPGA`
  
