@@ -22,18 +22,27 @@ Computer Engineering student at **Politecnico di Milano**, interested in how com
 ## Projects
  
 **[Matrix Multiplication Optimization Analysis](https://github.com/AntonCicalese/MatrixMul-Optimization)** · *Completed(for now)*
+
 A study of matrix multiplication optimization techniques for high-performance computing, written in C. Includes a Python script for benchmarking and plotting the results.
 `C` `Python` `HPC`
 
-**Image to ASCII Renderer** · *upcoming*
-A renderer that takes an image and prints it using ASCII characters.
+**[ASCII 3D Model renderer]([https://github.com/AntonCicalese/asciify](https://github.com/AntonCicalese/ascii-3d-renderer))** · *Work in progress*
+
+A 3D rendering engine that shows a 3D model in the CLI terminal.
+`C` `Image Processing` `ASCII Art`
+
+**[Image to ASCII converter](https://github.com/AntonCicalese/asciify)** · *Mostly works*
+
+A converter that takes an image and prints it using ASCII characters.
 `C` `Image Processing` `ASCII Art`
  
 **RISC-V Microprocessor on FPGA** · *Soon™*
+
 Designing and implementing a RISC-V processor in VHDL and running it on an FPGA.
 `VHDL` `RISC-V` `FPGA`
  
 **Operating System for the RISC-V Processor** · *planned*
+
 A custom operating system written to run on the processor above.
 `C` `Assembly` `Operating Systems`
  
