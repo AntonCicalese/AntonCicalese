@@ -26,7 +26,7 @@ Computer Engineering student at **Politecnico di Milano**, interested in how com
 A study of matrix multiplication optimization techniques for high-performance computing, written in C. Includes a Python script for benchmarking and plotting the results.
 `C` `Python` `HPC`
 
-**[ASCII 3D Model renderer]([https://github.com/AntonCicalese/asciify](https://github.com/AntonCicalese/ascii-3d-renderer)** · *Work in progress*
+**[ASCII 3D Model renderer](https://github.com/AntonCicalese/ascii-3d-renderer)** · *Work in progress*
 
 A 3D rendering engine that shows a 3D model in the CLI terminal.
 `C` `Image Processing` `ASCII Art`
