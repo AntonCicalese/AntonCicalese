@@ -29,7 +29,7 @@ A study of matrix multiplication optimization techniques for high-performance co
 **[ASCII 3D Model renderer](https://github.com/AntonCicalese/ascii-3d-renderer)** · *Work in progress*
 
 A 3D rendering engine that shows a 3D model in the CLI terminal.
-`C` `Image Processing` `ASCII Art`
+`C` `3D Rendering` `ASCII Art`
 
 **[Image to ASCII converter](https://github.com/AntonCicalese/asciify)** · *Mostly works*
 
