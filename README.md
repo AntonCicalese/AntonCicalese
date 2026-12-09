@@ -36,16 +36,6 @@ A 3D rendering engine that shows a 3D model in the CLI terminal.
 A converter that takes an image and prints it using ASCII characters.
 `C` `Image Processing` `ASCII Art`
  
-**RISC-V Microprocessor on FPGA** · *Soon™*
-
-Designing and implementing a RISC-V processor in VHDL and running it on an FPGA.
-`VHDL` `RISC-V` `FPGA`
- 
-**Operating System for the RISC-V Processor** · *planned*
-
-A custom operating system written to run on the processor above.
-`C` `Assembly` `Operating Systems`
- 
 ## GitHub stats
  
 <p>
